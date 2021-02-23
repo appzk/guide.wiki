@@ -76,11 +76,10 @@ Legend of annotations:
 ## 调试优化阶段
 
 - [x] web性能.
-- [ ] :runner: In the settings editor, provide high-fidelity support for additional settings types, such as colors.
 - [ ] 数据埋点.
 - [x] 合规检测
    - [ ] eslint检测.
-   - [ ] stylelint检测
+   - [ ] :runner stylelint检测
    - [ ] API检测
    - [ ] 兼容性检测
    - [ ] UI检测
